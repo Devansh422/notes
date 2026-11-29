@@ -1167,6 +1167,355 @@ Usually prepared for 5–10 years for the Detailed Project Report (DPR) and for 
 
 ---
 
+## KEY TOPICS — Most Important Topics
+
+### T1 Project Life Cycle (PLC)
+> **Why it matters:** asked almost every year, often together with the role of the project manager. Always draw the curve.
+
+**Definition:** the project life cycle is the series of phases a project passes through from the first idea to its closure. Each phase has its own goals, outputs (deliverables) and decision point.
+
+```
+ Cost / effort / staffing
+   │                 ┌──────────┐
+   │              ┌──┘          └──┐
+   │           ┌──┘                └──┐
+   │   ┌───────┘                      └────┐
+   └───┴─────────┴─────────────┴───────────┴────► Time
+      Conception   Planning      Execution    Closure
+      (risk highest)            (cost highest)
+```
+
+**Phases in detail:**
+1. **Conception / initiation:**
+   - Identify the need or opportunity.
+   - Pre-feasibility, then a full feasibility study.
+   - Prepare the project charter and appoint the project manager.
+   - *Output:* go / no-go decision, charter.
+2. **Definition / planning:**
+   - Detailed scope and Work Breakdown Structure (WBS).
+   - Schedule with Gantt chart and PERT/CPM.
+   - Budget, resource plan, risk plan, quality plan, communication plan.
+   - *Output:* Detailed Project Report (DPR), baseline plan.
+3. **Execution / implementation:**
+   - Procurement, construction or development, team management.
+   - Uses the **most money, people and time**.
+   - *Output:* the actual deliverables.
+4. **Monitoring and control** (runs alongside execution):
+   - Compare actual progress with the baseline (earned value: planned vs earned vs actual cost).
+   - Change control, corrective action, quality checks.
+5. **Termination / closure:**
+   - Hand over to the client; release staff and equipment.
+   - Settle contracts and close accounts.
+   - Post-project review and lessons learned.
+
+**Key characteristics of the curve:**
+- Cost and staffing: low → peak in execution → low.
+- Risk and uncertainty: highest at the start, falling as work is done.
+- Cost of making changes: lowest at the start, highest near the end. So plan well early.
+
+**Memory hook:** "**C**an **P**eople **E**xecute **C**orrectly?": Conception, Planning, Execution, Closure (with Monitoring throughout).
+
+**Likely questions:** explain the PLC with a diagram · explain the PLC and the role of a project manager · what happens in each phase?
+
+**See:** [3.4](#s3-4) · [3.3](#s3-3)
+
+### T2 Project Appraisal
+> **Why it matters:** a 10-mark favourite. Questions name 2–4 types of appraisal; learn all four with sub-points.
+
+**Definition:** project appraisal is the detailed assessment of a proposed project to judge whether it is technically, commercially, financially, economically, environmentally and managerially viable **before** funds are committed. Banks and investors base their decision on it.
+
+```
+ Idea → Pre-feasibility → Feasibility study → APPRAISAL → Investment decision → DPR → Implementation
+                                               │
+       ┌───────────┬────────────┬─────────────┼─────────────┬───────────┐
+   Technical   Market     Financial     Environmental   Managerial  Economic (SCBA)
+```
+
+| Appraisal | Key question | What is examined |
+|---|---|---|
+| **Technical** | Can it be built and run? | Technology, capacity, location, raw materials, utilities, machinery, layout, manpower, waste disposal, schedule |
+| **Market** | Will it sell? | Demand-supply gap, competition, price, market share, distribution, demand forecast |
+| **Financial** | Will it pay? | Project cost, means of finance, projected statements, NPV, IRR, payback, BEP, DSCR |
+| **Environmental** | Is it safe and legal for the environment? | EIA, pollution control, clearances (PCB, EPA 1986, MoEFCC), rehabilitation |
+| **Managerial** | Can the promoters deliver? | Promoters' background, net worth, own contribution, organisation structure, key staff |
+| **Economic** | Is it good for the country? | Social cost-benefit analysis (UNIDO, Little-Mirrlees) |
+
+**EIA steps:** screening → scoping → baseline data → impact prediction → mitigation plan → public hearing → decision → monitoring.
+
+**Conclusion:** a project should be accepted only if it passes **all** appraisals. A technically sound project still fails under weak management or with no market.
+
+**Likely questions:** what is project appraisal? Explain technical, environmental, market and managerial appraisal · write a note on EIA.
+
+**See:** [3.6](#s3-6) · [3.7](#s3-7)
+
+### T3 Capital Budgeting (NPV, IRR, PBP, ARR, PI)
+> **Why it matters:** the numerical that is asked most often. Practise one even and one uneven cash-flow example.
+
+**Definition:** capital budgeting is the process of evaluating and selecting long-term investments whose benefits come over several years.
+
+| Method | Formula | Accept if | Time value of money? |
+|---|---|---|---|
+| Payback period | Investment / annual inflow (or cumulative) | < target period | No |
+| ARR | Avg PAT / Avg investment × 100 | > required rate | No |
+| **NPV** | Σ CFₜ/(1+k)ᵗ − C₀ | **> 0** | Yes |
+| IRR | Rate where NPV = 0 | > cost of capital | Yes |
+| PI | PV of inflows / C₀ | > 1 | Yes |
+
+**Worked example (uneven cash flows):** investment ₹50,000; inflows ₹20,000, ₹15,000, ₹15,000, ₹10,000 in years 1–4; k = 10%.
+
+| Year | Cash flow | PV factor @10% | Present value | Cumulative cash flow |
+|---|---|---|---|---|
+| 1 | 20,000 | 0.909 | 18,180 | 20,000 |
+| 2 | 15,000 | 0.826 | 12,390 | 35,000 |
+| 3 | 15,000 | 0.751 | 11,265 | 50,000 |
+| 4 | 10,000 | 0.683 | 6,830 | 60,000 |
+| | | **Total PV** | **48,665** | |
+
+- **Payback** = **3 years** (cumulative inflow reaches 50,000 at the end of year 3) → looks acceptable.
+- **NPV** = 48,665 − 50,000 = **−₹1,335** → **reject**.
+- **PI** = 48,665 / 50,000 = **0.97** → below 1, reject.
+- **Lesson:** payback ignores the time value of money and the year-4 inflow, so it can approve a project that destroys value. This is why NPV is preferred.
+
+**IRR by interpolation:** IRR = L + NPV_L / (NPV_L − NPV_H) × (H − L), where L and H are the lower and higher trial rates.
+
+**NPV vs IRR conflict:** they can rank projects differently when project size or cash-flow timing differs. NPV assumes reinvestment at k (more realistic); IRR assumes reinvestment at the IRR. **Prefer NPV.**
+
+**Memory hook:** "**N**ever **I**gnore **P**resent value": NPV, IRR, PI discount; payback and ARR do not.
+
+**Likely questions:** explain capital budgeting techniques with a numerical · compare NPV and IRR · calculate payback, NPV and PI.
+
+**See:** [4.4](#s4-4) · [Formula Sheet](#u7-1)
+
+### T4 PERT and CPM
+> **Why it matters:** often asked as a numerical with a network diagram, or as "differentiate PERT and CPM".
+
+**Definitions:**
+- **CPM (Critical Path Method):** a deterministic network technique with one fixed time per activity, used for repetitive projects such as construction. It also handles time–cost trade-off (crashing).
+- **PERT (Program Evaluation and Review Technique):** a probabilistic technique with three time estimates per activity, used for new or R&D projects where times are uncertain.
+
+**Key terms:**
+- **Critical path:** the longest path through the network. Its activities have zero float, and its length is the shortest possible project duration.
+- **Forward pass** gives EST and EFT; **backward pass** gives LST and LFT.
+- **Total float** = LST − EST = LFT − EFT.
+
+**PERT formulas:** tₑ = (tₒ + 4tₘ + tₚ)/6 · σ² = ((tₚ − tₒ)/6)² · Z = (T − Tₑ)/σ_cp
+
+**Worked example:**
+
+```
+        A (4)        C (6)
+   ①──────────►②──────────►④──E (3)──►⑤
+   │                        ▲
+   └──B (6)───►③───D (3)───┘
+```
+
+| Activity | tₒ | tₘ | tₚ | tₑ = (tₒ+4tₘ+tₚ)/6 | σ² |
+|---|---|---|---|---|---|
+| A (1–2) | 2 | 4 | 6 | 4 | 0.444 |
+| B (1–3) | 3 | 5 | 13 | 6 | 2.778 |
+| C (2–4) | 4 | 6 | 8 | 6 | 0.444 |
+| D (3–4) | 1 | 3 | 5 | 3 | 0.444 |
+| E (4–5) | 2 | 3 | 4 | 3 | 0.111 |
+
+- **Paths:** A–C–E = 4 + 6 + 3 = **13 days**; B–D–E = 6 + 3 + 3 = 12 days.
+- **Critical path = A–C–E**, expected duration Tₑ = 13 days.
+- **Float** on B and D = 13 − 12 = 1 day.
+- **σ² of critical path** = 0.444 + 0.444 + 0.111 = 1.0 → σ = 1.
+- **Probability of finishing in 15 days:** Z = (15 − 13)/1 = 2 → from the normal table, **≈ 97.7%**.
+
+| PERT | CPM |
+|---|---|
+| Probabilistic | Deterministic |
+| 3 time estimates | 1 time estimate |
+| Event-oriented | Activity-oriented |
+| R&D, new projects | Construction, repetitive projects |
+| Focus on time | Time–cost trade-off (crashing) |
+
+**Likely questions:** differentiate PERT and CPM · find the critical path and the probability of completion.
+
+**See:** [3.8](#s3-8)
+
+### T5 Project Cost and Working Capital
+> **Why it matters:** "How is project cost estimated? How is working capital estimated?" is a standard 10-marker.
+
+**Cost of project:** total funds needed to set up the project and start operations.
+
+| Component | Includes |
+|---|---|
+| Land & site development | Land, levelling, fencing, roads |
+| Buildings & civil works | Factory, office, godown |
+| Plant & machinery | Price + freight, insurance, duties, installation |
+| Technical know-how | Collaboration, consultancy fees |
+| Misc. fixed assets | Furniture, vehicles, office equipment |
+| Preliminary & issue expenses | Registration, legal, underwriting |
+| Pre-operative expenses | Salaries, interest during construction, trial runs |
+| Contingency | 5–10% of fixed cost |
+| **Margin money for working capital** | Promoter's share of working capital |
+
+**Working capital:** funds for day-to-day operations. Gross WC = current assets; **Net WC = current assets − current liabilities**.
+
+```
+ Cash ──► Raw materials ──► Work-in-progress ──► Finished goods ──► Debtors ──► Cash
+                          (the operating cycle)
+```
+
+**Operating cycle** = RM period + WIP period + FG period + debtors period − creditors period.
+
+**Example:** RM 30 days + WIP 15 + FG 20 + debtors 45 − creditors 30 = **80 days**. The firm must finance 80 days of operations from working capital.
+
+**Estimation methods:**
+- Operating cycle method (cost of each item × holding period).
+- Percentage of sales method.
+- **Tandon Committee:** Method 1 → margin 25% of WC gap; **Method 2 → margin 25% of total current assets (most common)**; Method 3 → core current assets financed long-term.
+- **Nayak Committee (SSIs):** WC = 25% of turnover (bank 20%, promoter 5%).
+
+**Factors affecting WC:** nature of business, length of production cycle, credit policy, seasonality, growth, inflation.
+
+**Sources of WC:** cash credit / overdraft, trade credit, bill discounting, factoring, commercial paper, customer advances.
+
+**See:** [4.1](#s4-1) · [4.2](#s4-2)
+
+### T6 Risk and Uncertainty in Project Evaluation
+> **Why it matters:** appears as a theory question naming sensitivity analysis, certainty equivalent and RADR.
+
+**Risk vs uncertainty:** with risk, outcome probabilities are **known** (measurable); with uncertainty, they are **unknown**.
+
+**Types of project risk:** market/demand, technical, financial (interest, exchange rate), time overrun, cost overrun, political/regulatory, environmental, inflation, management.
+
+**Techniques:**
+1. **Risk-adjusted discount rate (RADR):** k′ = risk-free rate + risk premium. Riskier project → higher discount rate → lower NPV.
+2. **Certainty equivalent (CE):** convert risky cash flows to certain ones using α (0–1), then discount at the **risk-free** rate.
+   - *Example:* investment ₹80,000; CF yr 1 ₹50,000 (α = 0.9), yr 2 ₹60,000 (α = 0.8); risk-free rate 5%.
+   - Certain CFs = 45,000 and 48,000. PV = 45,000/1.05 + 48,000/1.05² = 42,857 + 43,537 = 86,394.
+   - **NPV ≈ ₹6,394** → accept.
+   - CE is considered better than RADR because it adjusts each year's cash flow separately instead of assuming risk grows with time.
+3. **Sensitivity analysis:** change one variable at a time (sales, price, cost) and see how NPV changes. It shows which variable is critical.
+4. **Scenario analysis:** NPV under pessimistic, most likely and optimistic cases (several variables change together).
+5. **Break-even analysis:** BEP (units) = FC / (SP − VC).
+   - *Example:* FC ₹2,00,000; SP ₹50; VC ₹30 → BEP = 2,00,000/20 = **10,000 units**. At 15,000 units of sales, margin of safety = 5,000 units (33%).
+6. **Probability analysis:** expected NPV = Σ p·NPV; σ; coefficient of variation = σ / expected NPV (lower = less risky).
+7. **Decision tree** (decisions in sequence) and **Monte Carlo simulation**.
+
+**Mitigation:** insurance, hedging, fixed-price contracts, diversification, contingency reserves, long-term supply agreements.
+
+**See:** [4.5](#s4-5)
+
+### T7 Projected Financial Statements and DPR
+> **Why it matters:** asked as "How are projected statements prepared? What is a DPR?". Write the income statement as a ladder.
+
+**Projected income statement (the ladder):**
+```
+ Sales (capacity × utilisation × price)
+ – Cost of production          = Gross profit
+ – Admin & selling expenses    = EBITDA
+ – Depreciation                = EBIT
+ – Interest                    = PBT
+ – Tax                         = PAT
+ – Dividend                    = Retained earnings  ──► goes to Reserves in the balance sheet
+```
+
+**How the statements link:**
+- PAT from the income statement → reserves in the **balance sheet**.
+- PAT + depreciation → funds from operations in the **cash flow / funds flow statement**.
+- Closing cash from the cash flow statement → cash in the balance sheet (the balancing figure).
+
+**Projected balance sheet:** liabilities (capital, reserves, term loans, unsecured loans, current liabilities) = assets (net fixed assets, investments, current assets, preliminary expenses not written off).
+
+**Projected cash flow:** opening cash + inflows (capital, loans, PBT + depreciation) − outflows (capex, WC increase, repayments, interest, tax, dividend) = closing cash. Shows **liquidity**.
+
+**Funds flow vs cash flow:** funds flow is based on working capital (broader, long-term); cash flow is based on cash only (short-term).
+
+**Key ratios:** DSCR = (PAT + depreciation + interest) / (interest + instalment), ideally 1.5–2 · current ratio ≥ 1.33 · debt-equity around 2:1.
+
+**DPR (Detailed Project Report):** the comprehensive final document that banks use to sanction loans and that serves as the blueprint for carrying out the project.
+- **Contents:** executive summary · promoters · project description · market analysis · technical details · environment · cost & means of finance · working capital · projected statements · ratios (BEP, DSCR, NPV, IRR) · sensitivity · schedule · SWOT · annexures.
+- **Importance:** needed for loans, planning tool, basis for monitoring, attracts investors.
+
+**See:** [4.6](#s4-6) · [4.7](#s4-7)
+
+### T8 Entrepreneurial Motivation and McClelland's Theory
+> **Why it matters:** the most frequently asked Unit 1 theory.
+
+**Motivation:** the inner drive that pushes a person to start and grow a venture.
+- **Push factors (necessity):** unemployment, job dissatisfaction.
+- **Pull factors (opportunity):** profit, independence, status.
+
+**McClelland's three acquired needs (1961):**
+
+| Need | Meaning | Typical person |
+|---|---|---|
+| **n-Ach (Achievement)** | Drive to excel against a standard | **Entrepreneur** |
+| n-Pow (Power) | Desire to influence or control others | Politician, manager |
+| n-Aff (Affiliation) | Desire for friendly relationships | Team player, counsellor |
+
+**Features of high n-Ach people:**
+- Prefer **moderate, calculated risk**: not gambling, not playing safe.
+- Want **quick, concrete feedback** on performance.
+- Take personal responsibility for outcomes.
+- Set challenging but achievable goals.
+
+**Kakinada experiment (1964):** achievement motivation training for businessmen in Kakinada (Andhra Pradesh) led to more new ventures and expansion. It proved n-Ach can be **developed**, which became the basis of EDPs in India.
+
+**Conclusion:** a society with a high n-Ach grows faster economically, so building n-Ach through training is a development tool.
+
+**See:** [1.6](#s1-6) · [1.7](#s1-7)
+
+### T9 Design Thinking and Innovation Process
+> **Why it matters:** the newest part of the syllabus and asked regularly from Unit 2.
+
+**Design Thinking:** a human-centred, iterative approach to solving problems, starting from empathy with users (IDEO, Stanford d.school).
+
+```
+ Empathise ──► Define ──► Ideate ──► Prototype ──► Test
+     ▲                                              │
+     └──────────── learn and iterate ◄──────────────┘
+   (understand)   (frame)  (diverge)   (build)   (validate)
+```
+
+1. **Empathise:** observe and interview users to understand real needs.
+2. **Define:** write the problem statement ("How might we…").
+3. **Ideate:** generate many ideas (**divergent thinking**), then pick the best (**convergent thinking**).
+4. **Prototype:** quick, cheap models.
+5. **Test:** get feedback; refine or go back to an earlier stage.
+
+**Three lenses:** desirability (people) · feasibility (technology) · viability (business).
+
+**Innovation management process:** idea generation → screening → concept testing → feasibility → prototyping → test marketing → commercialisation → review. The **Stage-Gate model** puts a go / kill decision after each stage.
+
+**Link to entrepreneurship:** finds product-market fit, lowers risk with cheap early tests, fits the Lean Start-up (Build-Measure-Learn, MVP). Examples: Airbnb, Apple, IDEO.
+
+**See:** [2.8](#s2-8) · [2.10](#s2-10) · [2.11](#s2-11)
+
+### T10 Social Entrepreneurship
+> **Why it matters:** Unit 5's core question; always include the comparison table and 3–4 Indian examples.
+
+**Definition:** applying entrepreneurial principles to create and run ventures that solve **social problems**; success is measured by **social impact**, not only profit (J. Gregory Dees).
+
+| Basis | Business entrepreneur | Social entrepreneur |
+|---|---|---|
+| Aim | Profit | Social impact |
+| Success measure | ROI, profit | Lives changed |
+| Profit use | Owners | Reinvested in the mission |
+| Funding | Equity, debt | Grants, CSR, impact investment, earned income |
+
+**Successful models:**
+
+| Venture | Model |
+|---|---|
+| Grameen Bank (Muhammad Yunus) | Microfinance: collateral-free group loans |
+| Amul (Verghese Kurien) | Co-operative |
+| Aravind Eye Care | Cross-subsidy: paying patients fund free surgeries |
+| SELCO (Harish Hande) | Low-income client model: solar energy |
+| SEWA (Ela Bhatt) | Union + co-operative bank for women |
+
+**Sustainability:** keep creating impact without permanent donor dependence; **Triple Bottom Line** = People, Planet, Profit.
+
+**Legal forms in India:** Trust (1882 Act), Society (1860 Act, 7 members), **Section 8 company** (Companies Act 2013, no dividends), co-operative. Tax: **12A/12AB** (exemption), **80G** (donor deduction); **FCRA** for foreign funds; **CSR Sec 135** (2% of average net profit).
+
+**See:** [5.2](#s5-2) · [5.4](#s5-4) · [5.5](#s5-5) · [5.8](#s5-8)
+
+---
+
 ## QUICK REVISION — Frequently Asked AKTU Questions
 
 ### Questions & Model Answers
