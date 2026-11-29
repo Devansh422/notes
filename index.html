@@ -70,12 +70,12 @@ main, .bar-in { width: var(--w-read); margin-inline: auto; }
 .card { background: var(--c-card); border-radius: var(--r-card); padding: var(--pad-l); margin-bottom: var(--gap); scroll-margin-top: 5.5rem; }
 .card.toc { padding: var(--pad-card); }
 
-/* Contents rows: 36 pills, concentric with the card (34 − 16 = 18) */
-.toc a { display: flex; align-items: center; gap: var(--gap); height: var(--h-field); padding: 0 var(--gap);
+/* Contents rows: 36 pills, concentric with the card (34 − 16 = 18). Long titles wrap instead of truncating. */
+.toc a { display: flex; align-items: baseline; gap: var(--gap); min-height: var(--h-field); padding: .375rem var(--gap);
   border-radius: var(--r-field); color: var(--c-text); text-decoration: none; font-size: var(--t-title); }
 .toc a:hover { background: var(--c-fill); }
 .toc a span { flex: none; min-width: 2rem; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
-.toc a em { font-style: normal; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.toc a em { font-style: normal; min-width: 0; }
 
 /* Card content: 3 sizes max (20 / 15 / 13) */
 .card h3 { margin: 0 0 var(--gap-l); color: var(--c-text); font: 600 var(--t-display)/1.5rem var(--font); }
